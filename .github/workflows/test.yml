@@ -23,8 +23,8 @@ jobs:
 
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v4
-    - uses: ruby/setup-ruby@v1
+    - uses: actions/checkout@v4.4.0
+    - uses: ruby/setup-ruby@v1.346.0
       with:
         ruby-version: ${{ matrix.ruby }}
         bundler-cache: true
